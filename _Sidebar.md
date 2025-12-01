@@ -1,6 +1,6 @@
 ## Main
 
-- **[Home](https://github.com/Glory-Day/Sparta-NBCamp-Game-Project/wiki/Home)**
+- **[Home](https://github.com/broccoli1962/Dungeon-Abyss-Project/wiki/home)**
 
 ## Rule
 
